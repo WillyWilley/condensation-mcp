@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+poc.py
+test_core.py
+.git/
